@@ -2,6 +2,7 @@
 (TL;DR)Core Requirements: Python 3.x, Streamlink, Video Player (MPV preferred, VLC supported).***
 
 🪟 Windows (PowerShell / CMD)
+
 ***Install Python:*** 
 
 python.org (Ensure "Add to PATH" is checked)
